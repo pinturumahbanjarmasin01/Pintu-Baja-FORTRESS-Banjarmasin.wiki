@@ -1,0 +1,35 @@
+TAHAN LAMA..!! WA 0821 7001 0763 (FORTRESS) Pintu 2 Daun Minimalis Modern Di Banjarmasin
+
+TAHAN LAMA..!! WA 0821 7001 0763 (FORTRESS) Pintu 2 Daun Minimalis Modern Di Banjarmasin, Pintu 2 Daun Modern Di Hulu Sungai Utara, Pintu 2 Minimalis Terbaru Di Tabalong, Pintu Apartemen Di Tanah Laut, Pintu Baja Minimalis Di Banjarbaru.
+
+FORTRESS adalah produk Pintu Baja Motif Kayu Sebuah terobosan inovasi terbaru sebagai alternatif pengganti pintu rumah konvensional yang mengunakan material baja sebagai bahan baku utamanya.
+
+Tingkatkan Keamanan Rumah Anda dengan 13 Keunggulan Fortress Pintu Baja! 
+- Material Baja Berkualitas Tinggi.
+- Finishing dengan Pola Serat Kayu Alami.
+- Kusen Baja dengan Detail Architrave yang Anggun.
+- Engsel Baja Tersembunyi dalam 4 Set.
+- Sistem Penguncian 5 Titik dengan Kunci Utama.
+- Sistem Keamanan A-B Lock dengan 7 Kunci Elektronik.
+- Dilengkapi dengan Slot/Grendel untuk Penguncian Tambahan.
+- Terdapat Lubang Pengintip.
+- Pelindung Karet pada Kusen dan Daun Pintu.
+- Lapisan Honeycomb Paper sebagai Penyerap Suara.
+- Lapisan PE-Film untuk Perlindungan Tambahan.
+- Dilengkapi dengan 6 Set Baut Pemasangan.
+- Memiliki Ambang Pintu yang Kokoh.
+
+Dapatkan keamanan yang tak tertandingi dengan Fortress Pintu Baja, solusi pintu yang kuat dan tahan lama untuk melindungi rumah Anda.
+
+Hubungi Kami Segera (0821-7001-0763)
+
+Head Office (Kantor Pusat) :
+Jl. Raya Binong Jl. Kp. Cijengir No. 99, Rt.005/Rw.003, Binong, Kec. Curug, Kabupaten Tangerang, Banten 15810
+
+Kantor Cabang JBS : (Solo, Pekanbaru, Surabaya, Lampung, Palembang, Kendari, Makassar, Balikpapan, Medan, Bali, Bandung, Manado, Pontianak, Palu, Banjarmasin, Sorong, Dan Kota Lainnya Menyusul)
+
+Provinsi Kalimantan Selatan Meliputi : Kab Balangan-Paringin, Kab Banjar-Martapura, Kab Barito Kuala-Marabahan, Kab Hulu Sungai Selatan-Kandangan, Kab Hulu Sungai Tengah-Barabai, Kab Hulu Sungai Utara-Amuntai, Kab Kotabaru-Kotabaru, Kab Tabalong-Tanjung, Kab Tanah Bumbu-Batulicin, Kab Tanah Laut-Pelaihari, Kab Tapin-Rantau, Kota Banjarbaru, Kota Banjarmasin Dan Seluruh Kota Se-Indonesia.
+
+#pintu2daunminimalismoderndibanjarmasin #pintu2daunmoderndihulusungaiutara #pintu2minimalisterbaruditabalong #pintuapartemenditanahlaut #pintubajaminimalisdibanjarbaru
+
+Pintu 2 Daun Minimalis Modern Di Banjarmasin, Pintu 2 Minimalis Terbaru Di Kotabaru, Pintu Apartemen Di Tanah Bumbu, Pintu Baja Minimalis Di Tapin, Pintu Balkon Lantai 2 Di Balangan.
